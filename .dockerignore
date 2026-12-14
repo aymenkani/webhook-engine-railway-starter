@@ -1,0 +1,8 @@
+.git
+node_modules
+dist
+assets
+.env
+.env.*
+README.md
+RAILWAY_TEMPLATE_README.md

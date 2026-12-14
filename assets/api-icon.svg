@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="whApiGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B0F1A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="whApiHex" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0B0F1A"/>
+  <circle cx="256" cy="256" r="240" fill="url(#whApiGlow)"/>
+  <path d="M236 86 Q256 74 276 86 L402 159 Q422 171 422 194 L422 318 Q422 341 402 353 L276 426 Q256 438 236 426 L110 353 Q90 341 90 318 L90 194 Q90 171 110 159 Z"
+        fill="#111827" stroke="url(#whApiHex)" stroke-width="18" stroke-linejoin="round"/>
+  <!-- Incoming event -> fan-out arrows -->
+  <circle cx="176" cy="256" r="26" fill="#FFFFFF"/>
+  <line x1="202" y1="256" x2="262" y2="256" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+  <line x1="262" y1="256" x2="326" y2="196" stroke="#22D3EE" stroke-width="14" stroke-linecap="round"/>
+  <line x1="262" y1="256" x2="334" y2="256" stroke="#8B5CF6" stroke-width="14" stroke-linecap="round"/>
+  <line x1="262" y1="256" x2="326" y2="316" stroke="#34D399" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="334" cy="192" r="18" fill="#22D3EE"/>
+  <circle cx="344" cy="256" r="18" fill="#A78BFA"/>
+  <circle cx="334" cy="320" r="18" fill="#34D399"/>
+</svg>
