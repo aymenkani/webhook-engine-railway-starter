@@ -1,5 +1,7 @@
 # Self-Hosted Webhook Delivery Engine (HMAC + SSRF Guard + Retries + DLQ + Dashboard UI)
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/self-hosted-webhook-delivery-engine-hmac?referralCode=2psx_t)
+
 Production-ready **4-service outbound webhook engine** (self-hosted Svix-lite) built with Node.js 22, TypeScript 5.8, Express 5, BullMQ, Bull Board, PostgreSQL 18, and Redis 8 — engineered for 1-click deployment on [Railway](https://railway.com) with zero required inputs.
 
 ## Architecture (4 Services, 1 Repo)
